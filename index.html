@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GLITCH PROD ARCHIVE</title>
+    <style>
+        :root {
+            --bg: #0e0b2a;
+            --accent: #4740c2;
+            --info-box: #212b8d;
+            --light-text: #a78bdf;
+        }
+
+        body {
+            background-color: var(--bg);
+            color: white;
+            font-family: 'Segoe UI', Tahoma, sans-serif;
+            margin: 0;
+            padding: 0;
+        }
+
+        header {
+            text-align: center;
+            padding: 60px 20px 20px 20px;
+            background: linear-gradient(to bottom, #16123d, var(--bg));
+        }
+
+        header h1 {
+            font-size: 3.5rem;
+            color: var(--light-text);
+            text-transform: uppercase;
+            letter-spacing: 5px;
+            margin: 0;
+            text-shadow: 0 0 20px var(--accent);
+        }
+
+        header p {
+            color: #ccc;
+            letter-spacing: 2px;
+            margin-top: 10px;
+        }
+
+        /* --- ESTILOS DEL BUSCADOR --- */
+        .search-container {
+            text-align: center;
+            margin-bottom: 50px;
+            padding: 0 20px;
+        }
+
+        #serieSearch {
+            width: 100%;
+            max-width: 500px;
+            padding: 15px 25px;
+            font-size: 1.1rem;
+            border-radius: 50px;
+            border: 2px solid var(--accent);
+            background: rgba(14, 11, 42, 0.8);
+            color: white;
+            outline: none;
+            transition: 0.3s;
+            box-shadow: 0 0 15px rgba(71, 64, 194, 0.3);
+        }
+
+        #serieSearch:focus {
+            box-shadow: 0 0 25px var(--accent);
+            border-color: var(--light-text);
+        }
+
+        #serieSearch::placeholder {
+            color: #666;
+        }
+
+        .container {
+            max-width: 1100px;
+            margin: 0 auto;
+            padding: 20px 20px 100px 20px;
+        }
+
+        .serie-section {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 50px;
+            margin-bottom: 120px;
+            flex-wrap: wrap;
+            transition: opacity 0.4s ease, transform 0.4s ease;
+        }
+
+        .serie-section:nth-child(even) { flex-direction: row-reverse; }
+
+        .visual-side {
+            flex: 1;
+            min-width: 300px;
+            text-align: center;
+        }
+
+        .visual-side img {
+            max-width: 100%;
+            filter: drop-shadow(0 0 15px var(--accent));
+            transition: transform 0.4s ease;
+        }
+
+        .visual-side img:hover { transform: scale(1.05) translateY(-10px); }
+
+        .info-side {
+            flex: 1.2;
+            min-width: 320px;
+        }
+
+        .info-card {
+            background: var(--info-box);
+            padding: 25px;
+            border-radius: 20px;
+            border: 2px solid var(--accent);
+            box-shadow: 8px 8px 0px var(--light-text);
+            transition: 0.3s ease;
+        }
+
+        .info-card:hover { transform: translate(-4px, -4px); box-shadow: 12px 12px 0px var(--accent); }
+
+        h2 { color: var(--light-text); margin-top: 0; text-transform: uppercase; letter-spacing: 2px; }
+        
+        .generos {
+            display: inline-block;
+            background: var(--bg);
+            padding: 5px 15px;
+            border-radius: 50px;
+            font-size: 0.85rem;
+            color: var(--light-text);
+            margin-bottom: 15px;
+            border: 1px solid var(--accent);
+        }
+
+        .description { line-height: 1.6; color: #f0f0f0; margin-bottom: 25px; }
+
+        .btn-link {
+            display: inline-block;
+            text-decoration: none;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+        .btn-link:hover { transform: scale(1.1) rotate(2deg); filter: brightness(1.2); }
+
+        .btn-link img { height: 60px; display: block; }
+
+        /* Estilo para ocultar series que no coinciden */
+        .hidden {
+            display: none !important;
+        }
+
+        @media (max-width: 768px) {
+            header h1 { font-size: 2.2rem; }
+            .serie-section, .serie-section:nth-child(even) { flex-direction: column; text-align: center; }
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>GLITCH PROD ARCHIVE</h1>
+    <p>ESTUDIO DE ANIMACIÓN INDEPENDIENTE</p>
+</header>
+
+<div class="search-container">
+    <input type="text" id="serieSearch" placeholder="Buscar una serie (ej: Murder Drones)...">
+</div>
+
+<div class="container" id="seriesGrid">
+
+    <section class="serie-section">
+        <div class="visual-side">
+            <img src="kit.img.png" alt="Visual Gameoverse">
+        </div>
+        <div class="info-side">
+            <div class="info-card">
+                <h2>Gameoverse</h2>
+                <div class="generos">COMEDIA, ACCIÓN, DRAMA</div>
+                <p class="description">Gameoverse es una serie animada sobre MUNDOS DE VIDEOJUEGOS... QUE EXPLOTAN DE FORMA ESPANTOSA. Salvarlos implica ayudar al malo a detener al bueno o todos morirán.</p>
+                <a href="https://youtu.be/V2Gx9icNQiA?si=g-6KL0pPkioCjoyG" class="btn-link" target="_blank">
+                    <img src="botonn.png" alt="Ver Trailer">
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <section class="serie-section">
+        <div class="visual-side">
+            <img src="funbun2.png" alt="Visual Circus">
+        </div>
+        <div class="info-side">
+            <div class="info-card">
+                <h2>THE AMAZING DIGITAL CIRCUS</h2>
+                <div class="generos">COMEDIA DE ANIMACIÓN OSCURA Y SURREALISTA</div>
+                <p class="description">Es una comedia psicológica surrealista sobre un grupo de adorables personajes que odian sus vidas y quieren escapar. La serie narra las aventuras de Pomni, una mujer normal que, inexplicablemente, queda atrapada en una realidad virtual con otras cinco personas y están sujetos de una IA excéntrica y a sus propios traumas personales.</p>
+                <a href="https://youtu.be/AjFk1cY265I?si=XyfmuTNqIYuNkD3W" class="btn-link" target="_blank">
+                    <img src="botonn.png" alt="Ver Trailer">
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <section class="serie-section">
+        <div class="visual-side">
+            <img src="gwennni.webp" alt="Visual Knights">
+        </div>
+        <div class="info-side">
+            <div class="info-card">
+                <h2>Knights of Guinevere</h2>
+                <div class="generos">THRILLER PSICOLÓGICO DE CIENCIA FICCIÓN</div>
+                <p class="description">Es un thriller psicológico ambientado en un futuro lejano que te da la bienvenida a un parque de atracciones planetario en las nubes... ¡y a las sombras que se esconden bajo ellas, donde una princesa androide rota podría ser el billete de dos soñadoras hacia una vida mejor, o a su fin! :3</p>
+                <a href="https://youtu.be/3oC8ta-7Rds?si=RXLT3GuMSRAsepzY" class="btn-link" target="_blank">
+                    <img src="botonn.png" alt="Ver Trailer">
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <section class="serie-section">
+        <div class="visual-side">
+            <img src="uziimm8.png" alt="Visual Murder Drones">
+        </div>
+        <div class="info-side">
+            <div class="info-card">
+                <h2>Murder Drones</h2>
+                <div class="generos">COMEDIA DE TERROR</div>
+                <p class="description">Uzi, una robot adolescente sarcástica y rebelde, se hace amiga de N, un dron de desmontaje optimista y excitable enviado para destruirla, creando lo que podemos suponer que es una relación muy nefasta para la humanidad.</p>
+                <a href="https://youtu.be/6QmzIr-q8tk?si=mdPwnLX5fqsqx_4F" class="btn-link" target="_blank">
+                    <img src="botonn.png" alt="Ver Trailer">
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <section class="serie-section">
+        <div class="visual-side">
+            <img src="mellaaa0.webp" alt="Visual Gaslight">
+        </div>
+        <div class="info-side">
+            <div class="info-card">
+                <h2>Gaslight District</h2>
+                <div class="generos">COMEDIA CRIMINAL SOBRENATURAL</div>
+                <p class="description">Una serie de crímenes sobrenaturales sobre una familia de gánsteres no muertos en un pueblo donde la muerte no significa nada y las consecuencias solo importan si no puedes librarte de ellas con tu astucia.</p>
+                <a href="https://youtu.be/07JmdlRkQmE?si=iOoKHnY2F5lLkye-" class="btn-link" target="_blank">
+                    <img src="botonn.png" alt="Ver Trailer">
+                </a>
+            </div>
+        </div>
+    </section>
+
+</div>
+
+<script>
+    // Seleccionamos el input y todas las secciones de series
+    const searchInput = document.getElementById('serieSearch');
+    const series = document.querySelectorAll('.serie-section');
+
+    // Escuchamos cuando el usuario escribe
+    searchInput.addEventListener('input', () => {
+        const filter = searchInput.value.toLowerCase(); // Convertimos a minúsculas
+
+        series.forEach(section => {
+            // Obtenemos el texto del título y la descripción
+            const title = section.querySelector('h2').innerText.toLowerCase();
+            const description = section.querySelector('.description').innerText.toLowerCase();
+
+            // Si el filtro coincide con el título o la descripción, mostramos; si no, ocultamos
+            if (title.includes(filter) || description.includes(filter)) {
+                section.classList.remove('hidden');
+            } else {
+                section.classList.add('hidden');
+            }
+        });
+    });
+</script>
+
+</body>
+</html>
